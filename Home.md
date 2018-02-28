@@ -1,0 +1,1 @@
+This a class project. We actually want to know how projects in GitHub works. today i am going to start the project which is based on a first person shooting game. I have pasted few codes basically the first few things. Gradually i will add more codes to this project.#   
